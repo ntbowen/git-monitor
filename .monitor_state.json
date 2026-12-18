@@ -98,8 +98,8 @@
   "containers/crun": {
     "last_commit": "1737128",
     "last_tag": "v0.3",
-    "last_release": "1.31",
-    "last_check": "2026-11-12T17:58:08.911426"
+    "last_release": "1.32",
+    "last_check": "2026-12-18T10:58:27.556194"
   },
   "containers/netavark": {
     "last_commit": "ca86815",
@@ -128,8 +128,8 @@
   "fastfetch-cli/fastfetch": {
     "last_commit": "ac62442",
     "last_tag": "v1.0.1",
-    "last_release": "2.72.0",
-    "last_check": "2026-11-28T06:53:32.830715"
+    "last_release": "2.73.0",
+    "last_check": "2026-12-18T10:58:35.545668"
   },
   "fujiapple852/trippy": {
     "last_commit": "346fc1c",
