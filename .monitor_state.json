@@ -115,9 +115,9 @@
   },
   "containers/podman-tui": {
     "last_commit": "9568df3",
-    "last_tag": "v2.0.0",
-    "last_release": "v2.0.0",
-    "last_check": "2026-09-06T05:38:50.598468"
+    "last_tag": "v2.1.0",
+    "last_release": "v1.11.4",
+    "last_check": "2026-12-22T03:05:58.283173"
   },
   "Coporton/IDM-Activation-Script": {
     "last_commit": "88fed2a",
