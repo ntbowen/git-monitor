@@ -175,9 +175,9 @@
   },
   "LibreSpark/LibreTV": {
     "last_commit": "78ee8bb",
-    "last_tag": "v2.24.4",
-    "last_release": "v2.24.4",
-    "last_check": "2026-12-20T10:38:01.309918"
+    "last_tag": "v2.24.5",
+    "last_release": "v2.24.5",
+    "last_check": "2026-12-25T19:38:05.116424"
   },
   "MoonTechLab/LunaTV": {
     "last_commit": "9906b5b",
@@ -194,8 +194,8 @@
   "opendatalab/MinerU": {
     "last_commit": "eb02745",
     "last_tag": "v4.0.0a6",
-    "last_release": "mineru-4.5.2-released",
-    "last_check": "2026-12-25T13:17:48.658328"
+    "last_release": "mineru-4.5.3-released",
+    "last_check": "2026-12-25T19:38:09.942303"
   },
   "orion-lib/OrionTV": {
     "last_commit": "3526189",
